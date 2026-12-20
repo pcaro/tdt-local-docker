@@ -1,6 +1,6 @@
 services:
   tdt-local:
-    image: ghcr.io/pcaro/tdt-local-docker:1.3.0
+    image: ghcr.io/pcaro/tdt-local-docker:1.5.0
     # Para construirla en tu equipo: comenta "image" y descomenta
     # "build".
     # build:
